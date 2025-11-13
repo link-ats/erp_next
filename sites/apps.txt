@@ -1,0 +1,6 @@
+frappe
+lending
+hospitality
+healthcare
+payments
+erpnext

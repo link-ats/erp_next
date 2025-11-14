@@ -1,0 +1,61 @@
+{
+    "frappe": {
+        "resolution": {
+            "commit_hash": null,
+            "branch": null
+        },
+        "required": [],
+        "idx": 1,
+        "version": "15.68.0"
+    },
+    "payments": {
+        "is_repo": true,
+        "resolution": {
+            "commit_hash": "6012958d2139b7546837189b9615366d3525605b",
+            "branch": "develop"
+        },
+        "required": [],
+        "idx": 2,
+        "version": "0.0.1"
+    },
+    "erpnext": {
+        "is_repo": true,
+        "resolution": {
+            "commit_hash": "7fb557197acc646e1e39bf104ef96486ac03b32c",
+            "branch": "version-15"
+        },
+        "required": [],
+        "idx": 3,
+        "version": "15.60.2"
+    },
+    "lending": {
+        "is_repo": true,
+        "resolution": {
+            "commit_hash": "c525aabf6af082b343ba35b3e43e43594c0c05ce",
+            "branch": "develop"
+        },
+        "required": [],
+        "idx": 4,
+        "version": "0.0.1"
+    },
+    "hospitality": {
+        "is_repo": true,
+        "resolution": {
+            "commit_hash": "2003ff8db7d7fbc453a9d14da0f971b9186a0b4b",
+            "branch": "develop"
+        },
+        "required": [],
+        "idx": 5,
+        "version": "0.0.1"
+    },
+    "healthcare": {
+        "is_repo": true,
+        "resolution": {
+            "commit_hash": "aa1fe911a42314d317ae1e71d411be6adda4567f",
+            "branch": "develop"
+        },
+        "required": [],
+        "idx": 6,
+        "version": "16.0.0-dev"
+    }
+}

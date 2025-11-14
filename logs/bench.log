@@ -1,0 +1,256 @@
+2025-05-10 15:37:16,871 DEBUG cd frappe-bench && python3 -m venv env
+2025-05-10 15:37:20,393 DEBUG cd frappe-bench && /home/link/frappe-bench/env/bin/python -m pip install --quiet --upgrade pip
+2025-05-10 15:37:23,132 DEBUG cd frappe-bench && /home/link/frappe-bench/env/bin/python -m pip install --quiet wheel
+2025-05-10 15:37:25,334 LOG Getting frappe
+2025-05-10 15:37:25,335 DEBUG cd frappe-bench/apps && git clone https://github.com/frappe/frappe.git --branch version-15 --depth 1 --origin upstream
+2025-05-10 15:37:30,658 LOG Installing frappe
+2025-05-10 15:37:30,659 DEBUG cd /home/link/frappe-bench && /home/link/frappe-bench/env/bin/python -m pip install --quiet --upgrade -e /home/link/frappe-bench/apps/frappe 
+2025-05-10 15:39:07,446 DEBUG cd /home/link/frappe-bench/apps/frappe && yarn install --check-files
+2025-05-10 15:40:46,972 DEBUG cd frappe-bench && bench build
+2025-05-10 15:40:47,128 INFO /usr/local/bin/bench build
+2025-05-10 15:41:19,874 LOG setting up backups
+2025-05-10 15:41:19,897 LOG backups were set up
+2025-05-10 15:41:19,897 INFO Bench frappe-bench initialized
+2025-05-10 15:41:56,072 INFO /usr/local/bin/bench start
+2025-05-10 15:41:56,372 INFO /usr/local/bin/bench worker
+2025-05-10 15:41:56,402 INFO /usr/local/bin/bench watch
+2025-05-10 15:41:56,423 INFO /usr/local/bin/bench schedule
+2025-05-10 15:41:56,458 INFO /usr/local/bin/bench serve --port 8000
+2025-05-10 15:42:28,597 INFO /usr/local/bin/bench new-site site1.local
+2025-05-10 15:43:26,593 INFO /usr/local/bin/bench use site1.local
+2025-05-10 15:43:33,982 INFO /usr/local/bin/bench start
+2025-05-10 15:43:34,306 INFO /usr/local/bin/bench serve --port 8000
+2025-05-10 15:43:34,318 INFO /usr/local/bin/bench schedule
+2025-05-10 15:43:34,350 INFO /usr/local/bin/bench watch
+2025-05-10 15:43:34,561 INFO /usr/local/bin/bench worker
+2025-05-10 15:45:22,493 INFO /usr/local/bin/bench get-app payments
+2025-05-10 15:45:23,018 LOG Getting payments
+2025-05-10 15:45:23,018 DEBUG cd ./apps && git clone https://github.com/frappe/payments.git  --depth 1 --origin upstream
+2025-05-10 15:45:24,024 LOG Installing payments
+2025-05-10 15:45:24,025 DEBUG cd /home/link/frappe-bench && /home/link/frappe-bench/env/bin/python -m pip install --quiet --upgrade -e /home/link/frappe-bench/apps/payments 
+2025-05-10 15:45:32,033 DEBUG bench build --app payments
+2025-05-10 15:45:32,187 INFO /usr/local/bin/bench build --app payments
+2025-05-10 15:45:46,545 INFO /usr/local/bin/bench --site site1.local install-app payments
+2025-05-10 15:46:10,224 INFO /usr/local/bin/bench start
+2025-05-10 15:46:10,522 INFO /usr/local/bin/bench serve --port 8000
+2025-05-10 15:46:10,541 INFO /usr/local/bin/bench worker
+2025-05-10 15:46:10,553 INFO /usr/local/bin/bench watch
+2025-05-10 15:46:10,614 INFO /usr/local/bin/bench schedule
+2025-05-10 15:49:02,235 INFO /usr/local/bin/bench get-app erpnext --branch version-15
+2025-05-10 15:49:02,743 LOG Getting erpnext
+2025-05-10 15:49:02,743 DEBUG cd ./apps && git clone https://github.com/frappe/erpnext.git --branch version-15 --depth 1 --origin upstream
+2025-05-10 15:49:07,595 LOG Installing erpnext
+2025-05-10 15:49:07,600 DEBUG cd /home/link/frappe-bench && /home/link/frappe-bench/env/bin/python -m pip install --quiet --upgrade -e /home/link/frappe-bench/apps/erpnext 
+2025-05-10 15:49:26,230 DEBUG cd /home/link/frappe-bench/apps/erpnext && yarn install --check-files
+2025-05-10 15:49:27,371 DEBUG bench build --app erpnext
+2025-05-10 15:49:27,517 INFO /usr/local/bin/bench build --app erpnext
+2025-05-10 15:49:35,102 INFO /usr/local/bin/bench --site site1.local install-app erpnext
+2025-05-10 15:50:58,535 INFO /usr/local/bin/bench --site site1.local reinstall
+2025-05-10 15:51:57,494 INFO /usr/local/bin/bench --site site1.local install-app erpnext
+2025-05-10 15:53:59,017 INFO /usr/local/bin/bench get-app lending
+2025-05-10 15:53:59,536 LOG Getting lending
+2025-05-10 15:53:59,537 DEBUG cd ./apps && git clone https://github.com/frappe/lending.git  --depth 1 --origin upstream
+2025-05-10 15:54:00,833 LOG Installing lending
+2025-05-10 15:54:00,834 DEBUG cd /home/link/frappe-bench && /home/link/frappe-bench/env/bin/python -m pip install --quiet --upgrade -e /home/link/frappe-bench/apps/lending 
+2025-05-10 15:54:03,367 DEBUG bench build --app lending
+2025-05-10 15:54:03,524 INFO /usr/local/bin/bench build --app lending
+2025-05-10 15:54:30,841 INFO /usr/local/bin/bench --site site1.local list-apps
+2025-05-10 15:54:57,495 INFO /usr/local/bin/bench --site site1.local install-app lending
+2025-05-10 15:55:15,554 INFO /usr/local/bin/bench --site site1.local list-apps
+2025-08-18 15:28:01,963 INFO /usr/local/bin/bench start
+2025-08-18 15:28:02,482 INFO /usr/local/bin/bench worker
+2025-08-18 15:28:02,511 INFO /usr/local/bin/bench watch
+2025-08-18 15:28:02,556 INFO /usr/local/bin/bench schedule
+2025-08-18 15:28:02,959 INFO /usr/local/bin/bench serve --port 8000
+2025-08-18 18:00:01,900 INFO /usr/local/bin/bench --verbose --site all backup
+2025-08-18 18:30:35,567 INFO /usr/local/bin/bench get-app hospitality
+2025-08-18 18:30:36,078 LOG Getting hospitality
+2025-08-18 18:30:36,079 DEBUG cd ./apps && git clone https://github.com/frappe/hospitality.git  --depth 1 --origin upstream
+2025-08-18 18:30:37,311 LOG Installing hospitality
+2025-08-18 18:30:37,312 DEBUG cd /home/link/frappe-bench && /home/link/frappe-bench/env/bin/python -m pip install --quiet --upgrade -e /home/link/frappe-bench/apps/hospitality 
+2025-08-18 18:30:40,730 DEBUG bench build --app hospitality
+2025-08-18 18:30:40,911 INFO /usr/local/bin/bench build --app hospitality
+2025-08-18 18:30:44,172 INFO A newer version of bench is available: 5.24.1 → 5.25.9
+2025-08-18 18:31:19,923 INFO /usr/local/bin/bench --site site1.local install-app hospitality
+2025-08-18 18:31:41,167 INFO /usr/local/bin/bench start
+2025-08-18 18:31:41,508 INFO /usr/local/bin/bench serve --port 8000
+2025-08-18 18:31:41,522 INFO /usr/local/bin/bench watch
+2025-08-18 18:31:41,610 INFO /usr/local/bin/bench schedule
+2025-08-18 18:31:41,743 INFO /usr/local/bin/bench worker
+2025-08-18 18:34:21,203 INFO /usr/local/bin/bench new-site site2.local
+2025-08-18 18:36:27,983 INFO /usr/local/bin/bench use site2.local
+2025-08-18 18:37:32,094 INFO /usr/local/bin/bench --site site2.local install-app erpnext
+2025-08-18 18:39:25,890 INFO /usr/local/bin/bench get-app healthcare version-15
+2025-08-18 18:39:26,725 WARNING /usr/local/bin/bench get-app healthcare version-15 executed with exit code 1
+2025-08-18 18:39:27,196 INFO A newer version of bench is available: 5.24.1 → 5.25.9
+2025-08-18 18:40:13,600 INFO /usr/local/bin/bench get-app healthcare version-16
+2025-08-18 18:40:14,440 WARNING /usr/local/bin/bench get-app healthcare version-16 executed with exit code 1
+2025-08-18 18:40:14,891 INFO A newer version of bench is available: 5.24.1 → 5.25.9
+2025-08-18 18:40:20,443 INFO /usr/local/bin/bench get-app healthcare version-14
+2025-08-18 18:40:21,285 WARNING /usr/local/bin/bench get-app healthcare version-14 executed with exit code 1
+2025-08-18 18:40:21,734 INFO A newer version of bench is available: 5.24.1 → 5.25.9
+2025-08-18 18:40:35,509 INFO /usr/local/bin/bench get-app healthcare
+2025-08-18 18:40:35,970 LOG Getting healthcare
+2025-08-18 18:40:35,971 DEBUG cd ./apps && git clone https://github.com/frappe/healthcare.git  --depth 1 --origin upstream
+2025-08-18 18:40:37,248 LOG Installing healthcare
+2025-08-18 18:40:37,249 DEBUG cd /home/link/frappe-bench && /home/link/frappe-bench/env/bin/python -m pip install --quiet --upgrade -e /home/link/frappe-bench/apps/healthcare 
+2025-08-18 18:40:42,861 DEBUG bench build --app healthcare
+2025-08-18 18:40:43,026 INFO /usr/local/bin/bench build --app healthcare
+2025-08-18 18:40:46,310 INFO A newer version of bench is available: 5.24.1 → 5.25.9
+2025-08-18 18:41:06,200 INFO /usr/local/bin/bench --site site2.local install-app healthcare
+2025-08-18 18:42:41,608 INFO /usr/local/bin/bench get-app healthcare version-15
+2025-08-18 18:42:42,465 WARNING /usr/local/bin/bench get-app healthcare version-15 executed with exit code 1
+2025-08-18 18:42:42,926 INFO A newer version of bench is available: 5.24.1 → 5.25.9
+2025-08-18 18:45:44,405 INFO /usr/local/bin/bench get-app https://github.com/frappe/healthcare --branch version-15
+2025-08-18 18:45:50,916 INFO App moved from apps/healthcare to archived/apps/healthcare-2025-08-18
+2025-08-18 18:45:50,925 LOG Getting healthcare
+2025-08-18 18:45:50,925 DEBUG cd ./apps && git clone https://github.com/frappe/healthcare --branch version-15 --depth 1 --origin upstream
+2025-08-18 18:45:52,349 LOG Installing healthcare
+2025-08-18 18:45:52,349 DEBUG cd /home/link/frappe-bench && /home/link/frappe-bench/env/bin/python -m pip install --quiet --upgrade -e /home/link/frappe-bench/apps/healthcare 
+2025-08-18 18:45:57,767 DEBUG bench build --app healthcare
+2025-08-18 18:45:57,933 INFO /usr/local/bin/bench build --app healthcare
+2025-08-18 18:46:01,121 INFO A newer version of bench is available: 5.24.1 → 5.25.9
+2025-08-18 18:46:44,069 INFO /usr/local/bin/bench --site site2.local install-app healthcare
+2025-08-18 18:47:21,919 INFO /usr/local/bin/bench start
+2025-08-18 18:47:22,312 INFO /usr/local/bin/bench worker
+2025-08-18 18:47:22,316 INFO /usr/local/bin/bench watch
+2025-08-18 18:47:22,339 INFO /usr/local/bin/bench serve --port 8000
+2025-08-18 18:47:22,531 INFO /usr/local/bin/bench schedule
+2025-08-19 00:00:01,662 INFO /usr/local/bin/bench --verbose --site all backup
+2025-08-19 06:00:01,410 INFO /usr/local/bin/bench --verbose --site all backup
+2025-08-19 12:00:01,956 INFO /usr/local/bin/bench --verbose --site all backup
+2025-09-28 12:41:20,000 INFO /usr/local/bin/bench start
+2025-09-28 12:41:20,638 INFO /usr/local/bin/bench watch
+2025-09-28 12:41:20,727 INFO /usr/local/bin/bench serve --port 8000
+2025-09-28 12:41:20,758 INFO /usr/local/bin/bench worker
+2025-09-28 12:41:20,883 INFO /usr/local/bin/bench schedule
+2025-09-28 18:00:01,740 INFO /usr/local/bin/bench --verbose --site all backup
+2025-09-29 00:00:02,064 INFO /usr/local/bin/bench --verbose --site all backup
+2025-09-29 06:00:01,953 INFO /usr/local/bin/bench --verbose --site all backup
+2025-09-29 12:00:01,660 INFO /usr/local/bin/bench --verbose --site all backup
+2025-09-29 18:00:01,717 INFO /usr/local/bin/bench --verbose --site all backup
+2025-09-30 00:00:01,843 INFO /usr/local/bin/bench --verbose --site all backup
+2025-09-30 06:00:01,310 INFO /usr/local/bin/bench --verbose --site all backup
+2025-09-30 11:51:50,368 INFO /usr/local/bin/bench start
+2025-09-30 11:51:50,905 INFO /usr/local/bin/bench worker
+2025-09-30 11:51:50,921 INFO /usr/local/bin/bench schedule
+2025-09-30 11:51:50,998 INFO /usr/local/bin/bench serve --port 8000
+2025-09-30 11:51:51,093 INFO /usr/local/bin/bench watch
+2025-09-30 12:00:02,061 INFO /usr/local/bin/bench --verbose --site all backup
+2025-09-30 15:14:16,153 INFO /usr/local/bin/bench start
+2025-09-30 15:14:16,908 INFO /usr/local/bin/bench watch
+2025-09-30 15:14:16,937 INFO /usr/local/bin/bench serve --port 8000
+2025-09-30 15:14:16,963 INFO /usr/local/bin/bench schedule
+2025-09-30 15:14:17,038 INFO /usr/local/bin/bench worker
+2025-09-30 18:00:01,432 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-01 00:00:01,451 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-01 06:00:01,785 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-01 12:00:01,640 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-01 18:00:01,841 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-02 00:00:01,389 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-02 06:00:01,520 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-02 12:00:01,766 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-02 18:00:02,026 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-03 00:00:01,308 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-03 06:00:01,878 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-03 12:00:01,466 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-03 18:00:01,692 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-04 00:00:01,814 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-04 06:00:01,486 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-04 12:00:02,109 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-04 18:00:01,927 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-05 00:00:02,110 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-05 06:00:01,950 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-05 12:00:01,261 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-05 18:00:02,347 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-06 00:00:01,689 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-06 06:00:01,648 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-06 12:00:01,511 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-06 18:00:02,098 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-07 00:00:01,676 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-07 06:00:01,598 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-07 12:00:02,100 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-07 18:00:02,149 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-08 00:00:02,023 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-08 06:00:02,285 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-08 12:00:01,407 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-08 18:00:01,700 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-09 00:00:02,238 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-09 06:00:01,603 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-09 12:00:02,148 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-09 18:00:01,632 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-10 00:00:01,703 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-10 06:00:02,172 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-10 12:00:01,521 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-10 18:00:02,147 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-11 00:00:01,685 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-11 06:00:01,503 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-11 12:00:01,576 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-11 18:00:01,539 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-12 00:00:01,642 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-12 06:00:01,608 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-12 12:00:01,545 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-12 18:00:01,889 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-13 00:00:01,229 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-13 06:00:01,975 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-13 12:00:01,897 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-13 18:00:02,016 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-14 00:00:01,766 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-14 06:00:01,474 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-14 12:00:02,108 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-14 18:00:01,829 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-15 00:00:01,798 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-15 15:20:36,859 INFO /usr/local/bin/bench start
+2025-10-15 15:20:37,512 INFO /usr/local/bin/bench worker
+2025-10-15 15:20:37,583 INFO /usr/local/bin/bench serve --port 8000
+2025-10-15 15:20:37,788 INFO /usr/local/bin/bench watch
+2025-10-15 15:20:37,843 INFO /usr/local/bin/bench schedule
+2025-10-15 18:00:01,665 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-16 00:00:01,573 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-16 06:00:01,733 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-16 12:00:01,769 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-16 18:00:01,610 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-17 00:00:01,322 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-17 06:00:01,676 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-17 12:00:01,472 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-17 18:00:01,628 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-18 00:00:01,798 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-18 06:00:02,067 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-18 12:00:02,136 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-18 18:00:01,586 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-19 00:00:01,817 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-19 06:00:01,318 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-19 12:00:01,352 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-19 18:00:01,982 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-20 00:00:02,013 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-20 06:00:01,473 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-20 12:00:02,162 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-25 13:57:01,810 INFO /usr/local/bin/bench start
+2025-10-25 13:57:02,455 INFO /usr/local/bin/bench serve --port 8000
+2025-10-25 13:57:02,505 INFO /usr/local/bin/bench schedule
+2025-10-25 13:57:02,604 INFO /usr/local/bin/bench watch
+2025-10-25 13:57:02,715 INFO /usr/local/bin/bench worker
+2025-10-25 18:00:01,757 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-26 00:00:01,621 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-26 06:00:01,494 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-26 12:00:02,213 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-26 18:00:01,630 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-27 00:00:02,286 INFO /usr/local/bin/bench --verbose --site all backup
+2025-10-27 06:00:01,693 INFO /usr/local/bin/bench --verbose --site all backup
+2025-11-13 12:26:53,692 INFO /usr/local/bin/bench start
+2025-11-13 12:26:54,451 INFO /usr/local/bin/bench watch
+2025-11-13 12:26:54,490 INFO /usr/local/bin/bench serve --port 8000
+2025-11-13 12:26:54,533 INFO /usr/local/bin/bench worker
+2025-11-13 12:26:54,628 INFO /usr/local/bin/bench schedule
+2025-11-13 12:32:53,423 INFO /usr/local/bin/bench export-json
+2025-11-13 13:00:41,229 INFO /usr/local/bin/bench start
+2025-11-13 13:00:41,610 INFO /usr/local/bin/bench serve --port 8000
+2025-11-13 13:00:41,639 INFO /usr/local/bin/bench watch
+2025-11-13 13:00:41,683 INFO /usr/local/bin/bench worker
+2025-11-13 13:00:41,786 INFO /usr/local/bin/bench schedule
+2025-11-14 20:28:31,542 INFO /usr/local/bin/bench start
+2025-11-14 20:28:32,228 INFO /usr/local/bin/bench worker
+2025-11-14 20:28:32,259 INFO /usr/local/bin/bench watch
+2025-11-14 20:28:32,302 INFO /usr/local/bin/bench schedule
+2025-11-14 20:28:32,305 INFO /usr/local/bin/bench serve --port 8000
+2025-11-14 20:28:55,002 INFO /usr/local/bin/bench --site site2.local backup

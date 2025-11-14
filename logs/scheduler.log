@@ -1,0 +1,12 @@
+2025-09-28 12:43:25,044 ERROR scheduler Skipped queueing erpnext.crm.utils.open_leads_opportunities_based_on_todays_event because it was found in queue for site2.local
+2025-09-28 12:43:25,052 ERROR scheduler Skipped queueing frappe.utils.change_log.check_for_update because it was found in queue for site2.local
+2025-09-28 12:43:25,067 ERROR scheduler Skipped queueing frappe.email.doctype.auto_email_report.auto_email_report.send_daily because it was found in queue for site2.local
+2025-09-28 12:43:25,087 ERROR scheduler Skipped queueing frappe.integrations.doctype.google_drive.google_drive.weekly_backup because it was found in queue for site2.local
+2025-09-28 12:43:25,108 ERROR scheduler Skipped queueing erpnext.assets.doctype.asset.depreciation.post_depreciation_entries because it was found in queue for site2.local
+2025-09-28 12:43:25,213 ERROR scheduler Skipped queueing frappe.desk.form.document_follow.send_weekly_updates because it was found in queue for site2.local
+2025-09-28 12:43:25,217 ERROR scheduler Skipped queueing frappe.integrations.doctype.dropbox_settings.dropbox_settings.take_backups_daily because it was found in queue for site2.local
+2025-09-28 12:43:25,224 ERROR scheduler Skipped queueing frappe.integrations.doctype.s3_backup_settings.s3_backup_settings.take_backups_weekly because it was found in queue for site2.local
+2025-09-28 12:43:25,228 ERROR scheduler Skipped queueing erpnext.accounts.doctype.process_subscription.process_subscription.create_subscription_process because it was found in queue for site2.local
+2025-09-28 12:43:25,232 ERROR scheduler Skipped queueing erpnext.setup.doctype.email_digest.email_digest.send because it was found in queue for site2.local
+2025-09-28 12:43:25,275 ERROR scheduler Skipped queueing frappe.integrations.doctype.dropbox_settings.dropbox_settings.take_backups_weekly because it was found in queue for site2.local
+2025-09-28 12:43:25,292 ERROR scheduler Skipped queueing frappe.social.doctype.energy_point_log.energy_point_log.send_weekly_summary because it was found in queue for site2.local

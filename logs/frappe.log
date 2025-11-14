@@ -1,0 +1,9 @@
+2025-09-28 13:25:45,846 ERROR frappe New Exception collected in error log
+Site: site2.local
+Form Dict: {'doc': '{"docstatus":0,"doctype":"Patient","name":"new-patient-qirdtnfzcf","__islocal":1,"__unsaved":1,"owner":"Administrator","naming_series":"HLC-PAT-.YYYY.-","blood_group":"","status":"Active","inpatient_status":"","report_preference":"","invite_user":1,"default_currency":"EGP","language":"en","patient_relation":[],"marital_status":"","__run_link_triggers":1,"first_name":"mohamed ","middle_name":"ali","last_name":"mohamed","sex":"Male","dob":"Invalid date"}', 'cmd': 'frappe.client.save'}
+2025-09-28 17:01:09,792 ERROR frappe New Exception collected in error log
+Site: site2.local
+Form Dict: {'chart_name': 'Patient Appointments', 'filters': '[["Patient Appointment","status","=","Scheduled",false],["Patient Appointment","company","=","DR.Islam Hassan Clinic",false]]', 'refresh': '1', 'time_interval': '', 'timespan': '', 'from_date': '2025-09-29', 'to_date': '2025-09-29', 'heatmap_year': '', 'cmd': 'frappe.desk.doctype.dashboard_chart.dashboard_chart.get'}
+2025-09-28 17:01:14,677 ERROR frappe New Exception collected in error log
+Site: site2.local
+Form Dict: {'chart_name': 'Patient Appointments', 'filters': '[["Patient Appointment","status","=","Scheduled",false],["Patient Appointment","company","=","DR.Islam Hassan Clinic",false]]', 'refresh': '1', 'time_interval': '', 'timespan': '', 'from_date': '2025-09-29', 'to_date': '2025-09-29', 'heatmap_year': '', 'cmd': 'frappe.desk.doctype.dashboard_chart.dashboard_chart.get'}
